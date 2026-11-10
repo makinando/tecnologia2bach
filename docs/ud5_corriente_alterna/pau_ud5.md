@@ -6,5 +6,5 @@
 
 ## ✅ Soluciones
 
-[Descargar soluciones PAU 25/26](URL){ .md-button .md-button--primary }
+[Descargar soluciones PAU 25/26](https://drive.google.com/file/d/1Wow1P79m4riHGVTODpbXx4XTt_T25RTb/view?usp=sharing){ .md-button .md-button--primary }
 
