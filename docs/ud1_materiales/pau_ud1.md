@@ -2,7 +2,7 @@
 
 ## 📋 Problemas
 
-[Descargar problemas PAU 26/27](){ .md-button .md-button--primary }
+[Descargar problemas PAU 26/27](https://drive.google.com/file/d/1K5ImfZFrc0RwuBqjvmegw7NWGySMgEgo/view?usp=drive_link){ .md-button .md-button--primary }
 
 [Descargar problemas PAU 25/26](https://drive.google.com/file/d/10b8jFIrvzwoqyCuMHMubs2hyAkxD-vGP/view?usp=drive_link){ .md-button .md-button--primary }
 
@@ -14,7 +14,7 @@
 
 ## ✅ Soluciones
 
-[Descargar soluciones PAU 26/27](){ .md-button .md-button--primary }
+[Descargar soluciones PAU 26/27](https://drive.google.com/file/d/1-hRLeNe_DsZ_gXzkZXARxzpSa_6V3wi_/view?usp=drive_link){ .md-button .md-button--primary }
 
 [Descargar soluciones PAU 25/26](https://drive.google.com/file/d/1C78Nq8j7jB3JoBPqCv4nKrhWE94qNmdP/view?usp=drive_link){ .md-button .md-button--primary }
 
